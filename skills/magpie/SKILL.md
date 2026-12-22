@@ -39,7 +39,7 @@ stop to ask the user's permission, or refuse outright in an unattended run, and 
   "with" count as features, a library's name searches that library. Colour and light or dark are ignored on purpose:
   colour is the skin you rewrite, so a dark showpiece can be right on a light page.
 - **`pick_component(id, spot: "<spot>")`:** gives the install command and notes and counts the pick (free: 3 a day; Pro:
-  unlimited). Swapping within a spot is free, so give every idea for one spot the SAME name. Out of picks: tell the user
+  unlimited). Swapping within a spot is free 10 times a day, so give every idea for one spot the SAME name. Out of picks: tell the user
   plainly (it says when the next frees up, their invite link and Pro) and build that spot from the project's own
   components; never get around the limit by installing from the library by hand.
 - **`open_library_link`:** opens a link the user copied from the Library (magpieui.dev/c/...).

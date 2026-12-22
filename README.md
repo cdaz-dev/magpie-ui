@@ -132,7 +132,7 @@ sort it quickly.
 
 **What does it cost?**
 Searching is free, with a free account. The free plan places 3 components a day, swapping a component in a spot you've
-already filled doesn't count, and each friend you invite who uses Magpie adds 5 more picks. Pro places as many as
+already filled doesn't count (up to 10 times a day), and each friend you invite who uses Magpie adds 5 more picks. Pro places as many as
 you like; prices are on [magpieui.dev/pricing](https://magpieui.dev/pricing). The code in this repository is MIT, and
 everything Magpie installs comes from the libraries' free collections. When a paid component is the best fit, Magpie
 shows it beside the free ones, labelled with its price; some of those are affiliate links, so Magpie may earn a small
