@@ -1,0 +1,707 @@
+{
+ "note": "How popular each library is, so searches put the best-known first. Tier A: 5,000+ GitHub stars (or a closed-source library of that standing), B: 1,000+, C: the rest. Refresh with scripts/rank.mjs. A library the user keeps dropping can be moved down in its \"override\".",
+ "updated": "2026-11-30",
+ "libraries": {
+  "@react-bits": {
+   "tier": "A",
+   "stars": 52959,
+   "repo": "DavidHDev/react-bits"
+  },
+  "@astryx": {
+   "tier": "A",
+   "stars": 33889,
+   "repo": "meta/astryx"
+  },
+  "@magicui": {
+   "tier": "A",
+   "stars": 23677,
+   "repo": "magicuidesign/magicui"
+  },
+  "@react-aria": {
+   "tier": "A",
+   "stars": 16081,
+   "repo": "adobe/react-spectrum"
+  },
+  "@assistant-ui": {
+   "tier": "A",
+   "stars": 13476,
+   "repo": "assistant-ui/assistant-ui"
+  },
+  "@coss": {
+   "tier": "A",
+   "stars": 11255,
+   "repo": "cosscom/ui"
+  },
+  "@lucide-animated": {
+   "tier": "A",
+   "stars": 8324,
+   "repo": "pqoqubbw/icons"
+  },
+  "@cult-ui": {
+   "tier": "A",
+   "stars": 7776,
+   "repo": "nolly-studio/cult-ui"
+  },
+  "@liquid-glass-ui": {
+   "tier": "A",
+   "stars": 7680,
+   "repo": "bilalgursen/liquid-glass"
+  },
+  "@motion-primitives": {
+   "tier": "A",
+   "stars": 7072,
+   "repo": "ibelick/motion-primitives"
+  },
+  "@canvas-ui": {
+   "tier": "A",
+   "stars": 5686,
+   "repo": "DavidHDev/canvas-ui"
+  },
+  "@animate-ui": {
+   "tier": "A",
+   "stars": 5162,
+   "repo": "imskyleen/animate-ui"
+  },
+  "@reui": {
+   "tier": "B",
+   "stars": 4358,
+   "repo": "keenthemes/reui"
+  },
+  "@kibo-ui": {
+   "tier": "B",
+   "stars": 3994,
+   "repo": "shadcnblocks/kibo"
+  },
+  "@ui-layouts": {
+   "tier": "B",
+   "stars": 3888,
+   "repo": "ui-layouts/uilayouts"
+  },
+  "@fancy": {
+   "tier": "B",
+   "stars": 3328,
+   "repo": "danielpetho/fancy"
+  },
+  "@evilcharts": {
+   "tier": "B",
+   "stars": 3196,
+   "repo": "legions-developer/evilcharts"
+  },
+  "@ai-elements": {
+   "tier": "B",
+   "stars": 2539,
+   "repo": "vercel/ai-elements"
+  },
+  "@kokonutui": {
+   "tier": "B",
+   "stars": 2448,
+   "repo": "kokonut-labs/kokonutui"
+  },
+  "@ncdai": {
+   "tier": "B",
+   "stars": 2442,
+   "repo": "ncdai/chanhdai.com"
+  },
+  "@tailark": {
+   "tier": "B",
+   "stars": 2348,
+   "repo": "tailark/blocks"
+  },
+  "@diceui": {
+   "tier": "B",
+   "stars": 2125,
+   "repo": "sadmann7/diceui"
+  },
+  "@8bitcn": {
+   "tier": "B",
+   "stars": 2089,
+   "repo": "TheOrcDev/8bitcn-ui"
+  },
+  "@beui": {
+   "tier": "B",
+   "stars": 2048,
+   "repo": "starc007/ui-components"
+  },
+  "@shadcn-studio": {
+   "tier": "B",
+   "stars": 2013,
+   "repo": "shadcnstudio/shadcn-studio"
+  },
+  "@intentui": {
+   "tier": "B",
+   "stars": 1979,
+   "repo": "irsyadadl/intentui"
+  },
+  "@eldoraui": {
+   "tier": "B",
+   "stars": 1978,
+   "repo": "karthikmudunuri/eldoraui"
+  },
+  "@blocks-so": {
+   "tier": "B",
+   "stars": 1863,
+   "repo": "ephraimduncan/blocks"
+  },
+  "@uiarc": {
+   "tier": "B",
+   "stars": 1399,
+   "repo": "kuratlielia/arc-library"
+  },
+  "@termcn": {
+   "tier": "B",
+   "stars": 1245,
+   "repo": "shadcn-labs/termcn"
+  },
+  "@smoothui": {
+   "tier": "B",
+   "stars": 1077,
+   "repo": "educlopez/smoothui"
+  },
+  "@affectui": {
+   "tier": "B",
+   "stars": 1003,
+   "repo": "flohoeller/affectui"
+  },
+  "@wigggle-ui": {
+   "tier": "C",
+   "stars": 903,
+   "repo": "wigggle-ui/ui"
+  },
+  "@uselayouts": {
+   "tier": "C",
+   "stars": 725,
+   "repo": "iurvish/uselayouts"
+  },
+  "@dotmatrix": {
+   "tier": "C",
+   "stars": 632,
+   "repo": "zzzzshawn/matrix"
+  },
+  "@elements": {
+   "tier": "C",
+   "stars": 568,
+   "repo": "crafter-station/elements"
+  },
+  "@billingsdk": {
+   "tier": "C",
+   "stars": 513,
+   "repo": "dodopayments/billingsdk"
+  },
+  "@svelte-bits": {
+   "tier": "C",
+   "stars": 416,
+   "repo": "DavidHDev/svelte-bits"
+  },
+  "@bundui": {
+   "tier": "C",
+   "stars": 411,
+   "repo": "bundui/components"
+  },
+  "@thegridcn": {
+   "tier": "C",
+   "stars": 401,
+   "repo": "educlopez/thegridcn-ui"
+  },
+  "@watermelon": {
+   "tier": "C",
+   "stars": 291,
+   "repo": "WatermelonCorp/watermelon-platform"
+  },
+  "@audio-ui": {
+   "tier": "C",
+   "stars": 220,
+   "repo": "ouestlabs/audio-ui"
+  },
+  "@hextaui": {
+   "tier": "C",
+   "stars": 172,
+   "repo": "preetsuthar17/hextaui"
+  },
+  "@8starlabs-ui": {
+   "tier": "C",
+   "stars": 148,
+   "repo": "8starlabs/ui"
+  },
+  "@boldkit": {
+   "tier": "C",
+   "stars": 137,
+   "repo": "ANIBIT14/boldkit"
+  },
+  "@xevrion": {
+   "tier": "C",
+   "stars": 95,
+   "repo": "xevrion/ui-lab"
+  },
+  "@aicanvas": {
+   "tier": "C",
+   "stars": 75,
+   "repo": "aicanvas-me/aicanvas"
+  },
+  "@000h-cojeev": {
+   "tier": "C",
+   "stars": 75,
+   "repo": "luv-jeri/cojeev-ui"
+  },
+  "@localmode": {
+   "tier": "C",
+   "stars": 73,
+   "repo": "LocalMode-AI/LocalMode"
+  },
+  "@spaceui": {
+   "tier": "C",
+   "stars": 68,
+   "repo": "usespaceui/ui"
+  },
+  "@motiq": {
+   "tier": "C",
+   "stars": 46,
+   "repo": "RMahammad/motiq"
+  },
+  "@ns-ui": {
+   "tier": "C",
+   "stars": 46,
+   "repo": "nikolas-sapa/ns-ui"
+  },
+  "@systaliko-ui": {
+   "tier": "C",
+   "stars": 36,
+   "repo": "YoucefBnm/Systaliko-UI"
+  },
+  "@kanpeki": {
+   "tier": "C",
+   "stars": 33,
+   "repo": "fellipeutaka/kanpeki"
+  },
+  "@gooseui": {
+   "tier": "C",
+   "stars": 33,
+   "repo": "goosen-x/gooseui"
+  },
+  "@keyframery": {
+   "tier": "C",
+   "stars": 26,
+   "repo": "keyframery/keyframery"
+  },
+  "@esuiss": {
+   "tier": "C",
+   "stars": 24,
+   "repo": "e-suiss/ui"
+  },
+  "@hairline": {
+   "tier": "C",
+   "stars": 23,
+   "repo": "Hairline-UI/inrond"
+  },
+  "@paceui": {
+   "tier": "C",
+   "stars": 18,
+   "repo": "paceui/community"
+  },
+  "@knowns-ui": {
+   "tier": "C",
+   "stars": 18,
+   "repo": "knowns-dev/knowns-ui"
+  },
+  "@glint-ui": {
+   "tier": "C",
+   "stars": 17,
+   "repo": "gabbygab18/glint-ui"
+  },
+  "@atomloader": {
+   "tier": "C",
+   "stars": 16,
+   "repo": "HimanshuTamoli24/loader"
+  },
+  "@dashral": {
+   "tier": "C",
+   "stars": 15,
+   "repo": "hasral/dashral"
+  },
+  "@siteplane": {
+   "tier": "C",
+   "stars": 12,
+   "repo": "LukasvanUden/siteplane-ui"
+  },
+  "@ndeko": {
+   "tier": "C",
+   "stars": 10,
+   "repo": "NdekoCode/ndekoui"
+  },
+  "@blode": {
+   "tier": "C",
+   "stars": 9,
+   "repo": "mblode/ui"
+  },
+  "@0nlytype": {
+   "tier": "C",
+   "stars": 8,
+   "repo": "luv-jeri/0nlyType"
+  },
+  "@honestui": {
+   "tier": "C",
+   "stars": 7,
+   "repo": "honestui/honestui"
+  },
+  "@nostalgia-ui": {
+   "tier": "C",
+   "stars": 7,
+   "repo": "giorgioliapakis/nostalgia-ui"
+  },
+  "@bevel": {
+   "tier": "C",
+   "stars": 6,
+   "repo": "hiteshbandhu/bevel"
+  },
+  "@mischief": {
+   "tier": "C",
+   "stars": 6,
+   "repo": "Tinkerers-Labs/mischief-ui"
+  },
+  "@devsloka": {
+   "tier": "C",
+   "stars": 6,
+   "repo": "devsloka/ui-devsloka"
+  },
+  "@bollard": {
+   "tier": "C",
+   "stars": 5,
+   "repo": "Tusharkhadde/Bollard-UI"
+  },
+  "@corsair-ui": {
+   "tier": "C",
+   "stars": 5,
+   "repo": "KevinGirelli/corsair-ui"
+  },
+  "@soonish": {
+   "tier": "C",
+   "stars": 5,
+   "repo": "rushikeshmahajann/soonish"
+  },
+  "@karaui": {
+   "tier": "C",
+   "stars": 4,
+   "repo": "kamisama-v0/Karaui"
+  },
+  "@eased": {
+   "tier": "C",
+   "stars": 4,
+   "repo": "easedui/ui"
+  },
+  "@uai": {
+   "tier": "C",
+   "stars": 4,
+   "repo": "victor-teles/uai"
+  },
+  "@viberdy": {
+   "tier": "C",
+   "stars": 4,
+   "repo": "viberdy-dev/ui"
+  },
+  "@usva": {
+   "tier": "C",
+   "stars": 4,
+   "repo": "matt-pasek/usva"
+  },
+  "@chartory": {
+   "tier": "C",
+   "stars": 4,
+   "repo": "chartory/charts"
+  },
+  "@tenvell": {
+   "tier": "C",
+   "stars": 2,
+   "repo": "raven-ai-esh/tenvell"
+  },
+  "@ai2": {
+   "tier": "C",
+   "stars": 2,
+   "repo": "ai2design/ai2-registry"
+  },
+  "@constella": {
+   "tier": "C",
+   "stars": 2,
+   "repo": "aayushbtw/constella"
+  },
+  "@pestoui": {
+   "tier": "C",
+   "stars": 2,
+   "repo": "pestoui/pestoui"
+  },
+  "@hyperblur": {
+   "tier": "C",
+   "stars": 2,
+   "repo": "Hyperblur/Hyperblur"
+  },
+  "@minidev": {
+   "tier": "C",
+   "stars": 2,
+   "repo": "amankaushik481/minidev-ui"
+  },
+  "@vip-ui": {
+   "tier": "C",
+   "stars": 2,
+   "repo": "thevipinmishra/vip-ui"
+  },
+  "@prequelui-animate": {
+   "tier": "C",
+   "stars": 1,
+   "repo": "prequelui/prequelui-animate"
+  },
+  "@reactframe": {
+   "tier": "C",
+   "stars": 1,
+   "repo": "AhmetLoca/reactframe-public"
+  },
+  "@creance": {
+   "tier": "C",
+   "stars": 1,
+   "repo": "amitshrivastavaa/creance"
+  },
+  "@caliper": {
+   "tier": "C",
+   "stars": 1,
+   "repo": "sarmaasis/caliperui"
+  },
+  "@davinciui": {
+   "tier": "C",
+   "stars": 1,
+   "repo": "sorkhademanthan/davinciui"
+  },
+  "@aceternity": {
+   "tier": "A",
+   "stars": null,
+   "note": "closed source, so no star count; one of the most used animated libraries (Manu Arora)"
+  },
+  "@skiper-ui": {
+   "tier": "B",
+   "stars": null,
+   "note": "closed source, so no star count"
+  },
+  "@craftui": {
+   "tier": "C",
+   "stars": null,
+   "note": "169 of 170 items need a paid account (checked 2026-12-01)",
+   "paid": true
+  },
+  "@sureui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@keyframeui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@stealth": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@neobrutal-ui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@akssoraui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@neumorphism-ui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@vue-bits": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@crucible": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@goodui": {
+   "tier": "C",
+   "stars": 0,
+   "repo": "emrahsinekli/goodui"
+  },
+  "@geturui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@beamline": {
+   "tier": "C",
+   "stars": 0,
+   "repo": "dprvda/beamline"
+  },
+  "@klarhimmel": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@pulld": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@litt": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@ouro": {
+   "tier": "C",
+   "stars": 0,
+   "repo": "ourostack/ouro-ui"
+  },
+  "@01orbital": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@cortexcn": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@furin": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@kind-ui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@miseui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@7ovr": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@pluginui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@dresscode": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@weinc": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@wideset": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@venusui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@uiception": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@synccn": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@shadcnui-blocks": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@preskok": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@panelui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@pacekit": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@cnippet": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@cubby-ui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@designali": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@devl": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@flx": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@getitdone": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@gridcn": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@keyline-ui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@moduix-react": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@oui": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@notra": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  },
+  "@cnippet-blocks": {
+   "tier": "C",
+   "stars": null,
+   "note": "no public repo found"
+  }
+ }
+}

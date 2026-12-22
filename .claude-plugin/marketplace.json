@@ -1,0 +1,16 @@
+{
+  "name": "magpie-ui",
+  "owner": {
+    "name": "cdaz",
+    "url": "https://github.com/cdaz-dev"
+  },
+  "description": "Magpie for Claude Code",
+  "plugins": [
+    {
+      "name": "magpie-ui",
+      "source": "./",
+      "description": "Finds polished UI. Makes it yours. 18,000+ components from 140 open-source libraries.",
+      "category": "design"
+    }
+  ]
+}

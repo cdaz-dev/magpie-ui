@@ -1,0 +1,27 @@
+{
+  "name": "magpie-ui",
+  "displayName": "Magpie UI",
+  "version": "1.4.0",
+  "description": "Finds polished UI. Makes it yours. 18,000+ components from 140 open-source libraries, fitted to your design.",
+  "author": {
+    "name": "cdaz",
+    "url": "https://github.com/cdaz-dev"
+  },
+  "homepage": "https://magpieui.dev",
+  "privacyPolicyUrl": "https://magpieui.dev/privacy",
+  "repository": "https://github.com/cdaz-dev/magpie-ui",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "ui",
+    "components",
+    "design",
+    "frontend",
+    "react",
+    "tailwind",
+    "shadcn",
+    "animation",
+    "design-engineering",
+    "claude-code"
+  ]
+}

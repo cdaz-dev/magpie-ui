@@ -1,0 +1,65 @@
+{
+ "note": "Paid libraries Magpie may recommend, never install. 'preview' is the CSS selector of the live demo box on the seller's public page (filmed by the recorder). 'items' pulls individual demo pages out of each catalogue page; 'embed' means those demo pages can be shown live in an iframe. ref.code is Magpie's referral code; leave it empty until the affiliate account is approved. 'popularity' is the GitHub stars of the seller's free sister library (sources with a live affiliate link come first, then the most popular). 'sidebar' is a page whose sidebar names each item's category. 'customize' means the demo page has a Customize panel the recorder can set to the user's colours and sizes.",
+ "sources": [
+  {
+   "id": "react-bits-pro",
+   "name": "React Bits Pro",
+   "site": "https://pro.reactbits.dev",
+   "sitemap": "https://pro.reactbits.dev/sitemap.xml",
+   "include": [
+    "/docs/components/",
+    "/docs/blocks/",
+    "/docs/app-ui/"
+   ],
+   "price": "from $129, one-time",
+   "ref": {
+    "param": "atp",
+    "code": "magpie"
+   },
+   "preview": "[data-preview-container]",
+   "popularity": 52959,
+   "sidebar": "https://pro.reactbits.dev/docs/components",
+   "customize": true
+  },
+  {
+   "id": "magic-ui-pro",
+   "name": "Magic UI Pro",
+   "site": "https://pro.magicui.design",
+   "sitemap": "https://pro.magicui.design/sitemap.xml",
+   "include": [
+    "/docs/sections/",
+    "/docs/templates/"
+   ],
+   "items": {
+    "pattern": "/preview/[a-z0-9-]+",
+    "embed": true
+   },
+   "price": "one-time licence",
+   "ref": {
+    "param": "ref",
+    "code": "magpie"
+   },
+   "popularity": 23677
+  },
+  {
+   "id": "shadcnblocks",
+   "name": "Shadcnblocks",
+   "site": "https://www.shadcnblocks.com",
+   "sitemap": "https://www.shadcnblocks.com/sitemap.xml",
+   "include": [
+    "/block/"
+   ],
+   "exclude": [
+    "-4x3"
+   ],
+   "free": "https://www.shadcnblocks.com/blocks/free",
+   "price": "Pro licence, one-time (shadcnblocks.com/pricing)",
+   "ref": {
+    "param": "atp",
+    "code": "magpie"
+   },
+   "preview": "iframe[src*=\"/preview/\"]",
+   "popularity": 3994
+  }
+ ]
+}
